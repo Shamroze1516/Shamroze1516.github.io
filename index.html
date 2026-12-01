@@ -41,6 +41,7 @@ th{font-weight:600;background:var(--zone)}td.n,th.n{text-align:right;white-space
 ul.facts{padding-left:18px;margin:0}ul.facts li{margin:6px 0}
 .tag{display:inline-block;border:1px solid var(--line);padding:2px 9px;margin:3px 4px 0 0;font-size:13px;background:var(--zone)}
 .scroll{overflow-x:auto}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:18px}.shots figure{margin:0;border:1px solid var(--line);background:var(--zone)}.shots a{display:block}.shots img{display:block;width:100%;height:auto;aspect-ratio:1510/750;border-bottom:1px solid var(--line)}.shots figcaption{padding:10px 14px;font-size:14px;color:var(--mut)}.shots figcaption b{display:block;color:var(--ink);font-family:"Space Grotesk";font-size:16px;font-weight:600}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
@@ -52,6 +53,17 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
   <p class="lede">An end-to-end analytics system I designed and run: six Amazon and marketplace data sources flow through Python and GitHub Actions automation into a Microsoft Fabric / Power BI semantic model, refreshed 8 times a day, with write-back planning, deal alerts and an AI assistant on top.</p>
   <div class="kpis" id="kpis"></div>
   <p class="note">Platform figures are real. Chart and table values below are sample data with the brand anonymized.</p>
+</section>
+
+<section class="band" style="padding-top:0">
+  <h2>Live dashboard pages</h2>
+  <p class="note" style="margin:0 0 12px">Real Power BI screenshots. Brand and business numbers are blurred for confidentiality. Click any page to enlarge.</p>
+  <div class="shots">
+    <figure><a href="images/overview.jpg" target="_blank" rel="noopener"><img src="images/overview.jpg" alt="Executive Overview dashboard page" loading="lazy" width="1510" height="750"></a><figcaption><b>Executive Overview</b>Today, yesterday, MTD, forecast, last month and YTD cards with organic vs PPC split and live source status.</figcaption></figure>
+    <figure><a href="images/profit.jpg" target="_blank" rel="noopener"><img src="images/profit.jpg" alt="Profit Tracker dashboard page" loading="lazy" width="1510" height="750"></a><figcaption><b>Profit Tracker</b>Monthly target vs run rate, editable plan, daily actual vs forecast bars with the fees that hit profit that day.</figcaption></figure>
+    <figure><a href="images/ads.jpg" target="_blank" rel="noopener"><img src="images/ads.jpg" alt="Ads Performance dashboard page" loading="lazy" width="1510" height="750"></a><figcaption><b>Ads Performance</b>Ad spend, sales, ACoS, TACoS, ROAS, CTR, CPC and conversion KPIs, then family, parent and SKU drill-down.</figcaption></figure>
+    <figure><a href="images/hourly.jpg" target="_blank" rel="noopener"><img src="images/hourly.jpg" alt="Hourly Sales dashboard page" loading="lazy" width="1510" height="750"></a><figcaption><b>Hourly Sales</b>When orders come in, hour by hour, in Amazon or Pakistan time, with cumulative share and hour-by-day grid.</figcaption></figure>
+  </div>
 </section>
 
 <section class="band" style="padding-top:0">
